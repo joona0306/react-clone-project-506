@@ -14,6 +14,7 @@ const sizeClass = {
 function ArrowButton({
  direction,
  size,
+
  label,
  className = "",
 }: ArrowButtonProps) {
