@@ -41,7 +41,7 @@ function Header() {
       flex items-center justify-center rounded-full bg-primary cursor-pointer size-9"
      >
       <img
-       src="/public/assets/icons/guide_search24.svg"
+       src="/assets/icons/guide_search24.svg"
        alt="검색 버튼 아이콘"
        className="size-4.5 brightness-0 invert"
       />
