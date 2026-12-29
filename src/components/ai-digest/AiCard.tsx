@@ -1,4 +1,7 @@
+import { Link } from "react-router";
+
 export type AiCardProps = {
+ id: string;
  kind: "article" | "review";
  title: string;
  summary: string;
@@ -11,7 +14,7 @@ const badges = {
  review: { label: "사용자 후기", icon: "/assets/icons/chat_fill.svg" },
 };
 
-function AiCard({ kind, title, summary, image }: AiCardProps) {
+function AiCard({ id, kind, title, summary, image }: AiCardProps) {
  const badge = badges[kind];
 
  return (
@@ -50,14 +53,14 @@ function AiCard({ kind, title, summary, image }: AiCardProps) {
    </p>
 
    {/* 바로 가기 */}
-   <a
-    href="#"
+   <Link
+    to={`/detail/${id}`}
     className="absolute bottom-9 left-9 flex h-8 items-center
       rounded-full bg-surface-muted px-3 text-body-sm leading-3.5 
       font-bold tracking-normal"
    >
     바로가기
-   </a>
+   </Link>
   </div>
  );
 }

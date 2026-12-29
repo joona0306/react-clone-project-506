@@ -3,6 +3,7 @@ import Footer from "./components/footer/Footer";
 import Header from "./components/header/Header";
 import DetailPage from "./pages/DetailPage";
 import MainPage from "./pages/MainPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
 function App() {
  return (
@@ -10,7 +11,8 @@ function App() {
    <Header />
    <Routes>
     <Route path="/" element={<MainPage />} />
-    <Route path="/detail" element={<DetailPage />} />
+    <Route path="/detail/:id" element={<DetailPage />} />
+    <Route path="*" element={<NotFoundPage />} />
    </Routes>
    <Footer />
   </>
